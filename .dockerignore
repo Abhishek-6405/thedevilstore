@@ -1,0 +1,16 @@
+.env*
+.run
+**/node_modules
+**/.venv
+**/__pycache__
+**/.pytest_cache
+**/dist
+**/test-results
+**/uploads
+.git
+backups
+**/*.sql
+**/*.sql.gz
+**/*.sql.zip
+**/*.sql.enc
+**/*.dump

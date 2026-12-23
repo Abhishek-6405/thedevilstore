@@ -1,0 +1,1346 @@
+{
+  "/images/detail-1.webp": {
+    "height": 1070,
+    "variants": [
+      {
+        "url": "/images/quality/detail-1-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/detail-1-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/detail-1-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/detail-1.webp?v=2",
+        "width": 908
+      }
+    ],
+    "width": 908
+  },
+  "/images/detail-10.webp": {
+    "height": 1070,
+    "variants": [
+      {
+        "url": "/images/quality/detail-10-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/detail-10-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/detail-10-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/detail-10.webp?v=2",
+        "width": 908
+      }
+    ],
+    "width": 908
+  },
+  "/images/detail-11.webp": {
+    "height": 1070,
+    "variants": [
+      {
+        "url": "/images/quality/detail-11-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/detail-11-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/detail-11-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/detail-11.webp?v=2",
+        "width": 908
+      }
+    ],
+    "width": 908
+  },
+  "/images/detail-12.webp": {
+    "height": 1070,
+    "variants": [
+      {
+        "url": "/images/quality/detail-12-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/detail-12-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/detail-12-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/detail-12.webp?v=2",
+        "width": 908
+      }
+    ],
+    "width": 908
+  },
+  "/images/detail-13.webp": {
+    "height": 1070,
+    "variants": [
+      {
+        "url": "/images/quality/detail-13-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/detail-13-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/detail-13-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/detail-13.webp?v=2",
+        "width": 908
+      }
+    ],
+    "width": 908
+  },
+  "/images/detail-14.webp": {
+    "height": 1070,
+    "variants": [
+      {
+        "url": "/images/quality/detail-14-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/detail-14-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/detail-14-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/detail-14.webp?v=2",
+        "width": 908
+      }
+    ],
+    "width": 908
+  },
+  "/images/detail-15.webp": {
+    "height": 1070,
+    "variants": [
+      {
+        "url": "/images/quality/detail-15-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/detail-15-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/detail-15-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/detail-15.webp?v=2",
+        "width": 908
+      }
+    ],
+    "width": 908
+  },
+  "/images/detail-16.webp": {
+    "height": 1070,
+    "variants": [
+      {
+        "url": "/images/quality/detail-16-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/detail-16-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/detail-16-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/detail-16.webp?v=2",
+        "width": 908
+      }
+    ],
+    "width": 908
+  },
+  "/images/detail-17.webp": {
+    "height": 1070,
+    "variants": [
+      {
+        "url": "/images/quality/detail-17-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/detail-17-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/detail-17-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/detail-17.webp?v=2",
+        "width": 908
+      }
+    ],
+    "width": 908
+  },
+  "/images/detail-18.webp": {
+    "height": 1070,
+    "variants": [
+      {
+        "url": "/images/quality/detail-18-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/detail-18-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/detail-18-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/detail-18.webp?v=2",
+        "width": 908
+      }
+    ],
+    "width": 908
+  },
+  "/images/detail-19.webp": {
+    "height": 1070,
+    "variants": [
+      {
+        "url": "/images/quality/detail-19-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/detail-19-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/detail-19-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/detail-19.webp?v=2",
+        "width": 908
+      }
+    ],
+    "width": 908
+  },
+  "/images/detail-2.webp": {
+    "height": 1070,
+    "variants": [
+      {
+        "url": "/images/quality/detail-2-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/detail-2-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/detail-2-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/detail-2.webp?v=2",
+        "width": 908
+      }
+    ],
+    "width": 908
+  },
+  "/images/detail-20.webp": {
+    "height": 1070,
+    "variants": [
+      {
+        "url": "/images/quality/detail-20-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/detail-20-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/detail-20-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/detail-20.webp?v=2",
+        "width": 908
+      }
+    ],
+    "width": 908
+  },
+  "/images/detail-21.webp": {
+    "height": 1070,
+    "variants": [
+      {
+        "url": "/images/quality/detail-21-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/detail-21-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/detail-21-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/detail-21.webp?v=2",
+        "width": 908
+      }
+    ],
+    "width": 908
+  },
+  "/images/detail-22.webp": {
+    "height": 1070,
+    "variants": [
+      {
+        "url": "/images/quality/detail-22-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/detail-22-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/detail-22-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/detail-22.webp?v=2",
+        "width": 908
+      }
+    ],
+    "width": 908
+  },
+  "/images/detail-23.webp": {
+    "height": 1070,
+    "variants": [
+      {
+        "url": "/images/quality/detail-23-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/detail-23-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/detail-23-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/detail-23.webp?v=2",
+        "width": 908
+      }
+    ],
+    "width": 908
+  },
+  "/images/detail-24.webp": {
+    "height": 1070,
+    "variants": [
+      {
+        "url": "/images/quality/detail-24-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/detail-24-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/detail-24-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/detail-24.webp?v=2",
+        "width": 908
+      }
+    ],
+    "width": 908
+  },
+  "/images/detail-3.webp": {
+    "height": 1070,
+    "variants": [
+      {
+        "url": "/images/quality/detail-3-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/detail-3-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/detail-3-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/detail-3.webp?v=2",
+        "width": 908
+      }
+    ],
+    "width": 908
+  },
+  "/images/detail-4.webp": {
+    "height": 1070,
+    "variants": [
+      {
+        "url": "/images/quality/detail-4-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/detail-4-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/detail-4-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/detail-4.webp?v=2",
+        "width": 908
+      }
+    ],
+    "width": 908
+  },
+  "/images/detail-5.webp": {
+    "height": 1070,
+    "variants": [
+      {
+        "url": "/images/quality/detail-5-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/detail-5-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/detail-5-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/detail-5.webp?v=2",
+        "width": 908
+      }
+    ],
+    "width": 908
+  },
+  "/images/detail-6.webp": {
+    "height": 1070,
+    "variants": [
+      {
+        "url": "/images/quality/detail-6-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/detail-6-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/detail-6-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/detail-6.webp?v=2",
+        "width": 908
+      }
+    ],
+    "width": 908
+  },
+  "/images/detail-7.webp": {
+    "height": 1070,
+    "variants": [
+      {
+        "url": "/images/quality/detail-7-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/detail-7-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/detail-7-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/detail-7.webp?v=2",
+        "width": 908
+      }
+    ],
+    "width": 908
+  },
+  "/images/detail-8.webp": {
+    "height": 1070,
+    "variants": [
+      {
+        "url": "/images/quality/detail-8-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/detail-8-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/detail-8-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/detail-8.webp?v=2",
+        "width": 908
+      }
+    ],
+    "width": 908
+  },
+  "/images/detail-9.webp": {
+    "height": 1070,
+    "variants": [
+      {
+        "url": "/images/quality/detail-9-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/detail-9-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/detail-9-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/detail-9.webp?v=2",
+        "width": 908
+      }
+    ],
+    "width": 908
+  },
+  "/images/editorial.webp": {
+    "height": 941,
+    "variants": [
+      {
+        "url": "/images/quality/editorial-480.webp",
+        "width": 480
+      },
+      {
+        "url": "/images/quality/editorial-840.webp",
+        "width": 840
+      },
+      {
+        "url": "/images/quality/editorial-1200.webp",
+        "width": 1200
+      },
+      {
+        "url": "/images/editorial.webp?v=2",
+        "width": 1672
+      }
+    ],
+    "width": 1672
+  },
+  "/images/fallback.webp": {
+    "height": 768,
+    "variants": [
+      {
+        "url": "/images/quality/fallback-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/fallback-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/fallback.webp?v=2",
+        "width": 768
+      }
+    ],
+    "width": 768
+  },
+  "/images/featured-wide.webp": {
+    "height": 941,
+    "variants": [
+      {
+        "url": "/images/quality/featured-wide-480.webp",
+        "width": 480
+      },
+      {
+        "url": "/images/quality/featured-wide-840.webp",
+        "width": 840
+      },
+      {
+        "url": "/images/quality/featured-wide-1200.webp",
+        "width": 1200
+      },
+      {
+        "url": "/images/featured-wide.webp?v=2",
+        "width": 1672
+      }
+    ],
+    "width": 1672
+  },
+  "/images/hero-mobile.webp": {
+    "height": 941,
+    "variants": [
+      {
+        "url": "/images/quality/hero-mobile-320.webp",
+        "width": 320
+      },
+      {
+        "url": "/images/quality/hero-mobile-480.webp",
+        "width": 480
+      },
+      {
+        "url": "/images/hero-mobile.webp?v=2",
+        "width": 612
+      }
+    ],
+    "width": 612
+  },
+  "/images/hero.webp": {
+    "height": 941,
+    "variants": [
+      {
+        "url": "/images/quality/hero-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/quality/hero-960.webp",
+        "width": 960
+      },
+      {
+        "url": "/images/quality/hero-1280.webp",
+        "width": 1280
+      },
+      {
+        "url": "/images/hero.webp?v=2",
+        "width": 1672
+      }
+    ],
+    "width": 1672
+  },
+  "/images/men.webp": {
+    "height": 1536,
+    "variants": [
+      {
+        "url": "/images/quality/men-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/men-600.webp",
+        "width": 600
+      },
+      {
+        "url": "/images/quality/men-840.webp",
+        "width": 840
+      },
+      {
+        "url": "/images/men.webp?v=2",
+        "width": 1024
+      }
+    ],
+    "width": 1024
+  },
+  "/images/product-1.webp": {
+    "galleryPosition": "50% 14%",
+    "height": 1402,
+    "variants": [
+      {
+        "url": "/images/quality/product-1-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/product-1-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/product-1-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/quality/product-1-900.webp",
+        "width": 900
+      },
+      {
+        "url": "/images/product-1.webp?v=2",
+        "width": 1122
+      }
+    ],
+    "width": 1122
+  },
+  "/images/product-10.webp": {
+    "galleryPosition": "50% 14%",
+    "height": 1402,
+    "variants": [
+      {
+        "url": "/images/quality/product-10-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/product-10-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/product-10-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/quality/product-10-900.webp",
+        "width": 900
+      },
+      {
+        "url": "/images/product-10.webp?v=2",
+        "width": 1122
+      }
+    ],
+    "width": 1122
+  },
+  "/images/product-11.webp": {
+    "galleryPosition": "50% 48%",
+    "height": 1402,
+    "variants": [
+      {
+        "url": "/images/quality/product-11-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/product-11-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/product-11-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/quality/product-11-900.webp",
+        "width": 900
+      },
+      {
+        "url": "/images/product-11.webp?v=2",
+        "width": 1122
+      }
+    ],
+    "width": 1122
+  },
+  "/images/product-12.webp": {
+    "galleryPosition": "50% 14%",
+    "height": 1402,
+    "variants": [
+      {
+        "url": "/images/quality/product-12-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/product-12-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/product-12-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/quality/product-12-900.webp",
+        "width": 900
+      },
+      {
+        "url": "/images/product-12.webp?v=2",
+        "width": 1122
+      }
+    ],
+    "width": 1122
+  },
+  "/images/product-13.webp": {
+    "galleryPosition": "50% 14%",
+    "height": 1402,
+    "variants": [
+      {
+        "url": "/images/quality/product-13-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/product-13-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/product-13-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/quality/product-13-900.webp",
+        "width": 900
+      },
+      {
+        "url": "/images/product-13.webp?v=2",
+        "width": 1122
+      }
+    ],
+    "width": 1122
+  },
+  "/images/product-14.webp": {
+    "galleryPosition": "50% 14%",
+    "height": 1402,
+    "variants": [
+      {
+        "url": "/images/quality/product-14-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/product-14-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/product-14-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/quality/product-14-900.webp",
+        "width": 900
+      },
+      {
+        "url": "/images/product-14.webp?v=2",
+        "width": 1122
+      }
+    ],
+    "width": 1122
+  },
+  "/images/product-15.webp": {
+    "galleryPosition": "50% 55%",
+    "height": 1402,
+    "variants": [
+      {
+        "url": "/images/quality/product-15-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/product-15-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/product-15-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/quality/product-15-900.webp",
+        "width": 900
+      },
+      {
+        "url": "/images/product-15.webp?v=2",
+        "width": 1122
+      }
+    ],
+    "width": 1122
+  },
+  "/images/product-16.webp": {
+    "galleryPosition": "50% 14%",
+    "height": 1402,
+    "variants": [
+      {
+        "url": "/images/quality/product-16-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/product-16-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/product-16-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/quality/product-16-900.webp",
+        "width": 900
+      },
+      {
+        "url": "/images/product-16.webp?v=2",
+        "width": 1122
+      }
+    ],
+    "width": 1122
+  },
+  "/images/product-17.webp": {
+    "galleryPosition": "50% 60%",
+    "height": 1402,
+    "variants": [
+      {
+        "url": "/images/quality/product-17-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/product-17-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/product-17-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/quality/product-17-900.webp",
+        "width": 900
+      },
+      {
+        "url": "/images/product-17.webp?v=2",
+        "width": 1122
+      }
+    ],
+    "width": 1122
+  },
+  "/images/product-18.webp": {
+    "galleryPosition": "50% 48%",
+    "height": 1402,
+    "variants": [
+      {
+        "url": "/images/quality/product-18-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/product-18-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/product-18-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/quality/product-18-900.webp",
+        "width": 900
+      },
+      {
+        "url": "/images/product-18.webp?v=2",
+        "width": 1122
+      }
+    ],
+    "width": 1122
+  },
+  "/images/product-19.webp": {
+    "galleryPosition": "50% 14%",
+    "height": 1402,
+    "variants": [
+      {
+        "url": "/images/quality/product-19-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/product-19-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/product-19-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/quality/product-19-900.webp",
+        "width": 900
+      },
+      {
+        "url": "/images/product-19.webp?v=2",
+        "width": 1122
+      }
+    ],
+    "width": 1122
+  },
+  "/images/product-2.webp": {
+    "galleryPosition": "50% 14%",
+    "height": 1402,
+    "variants": [
+      {
+        "url": "/images/quality/product-2-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/product-2-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/product-2-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/quality/product-2-900.webp",
+        "width": 900
+      },
+      {
+        "url": "/images/product-2.webp?v=2",
+        "width": 1122
+      }
+    ],
+    "width": 1122
+  },
+  "/images/product-20.webp": {
+    "galleryPosition": "50% 14%",
+    "height": 1402,
+    "variants": [
+      {
+        "url": "/images/quality/product-20-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/product-20-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/product-20-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/quality/product-20-900.webp",
+        "width": 900
+      },
+      {
+        "url": "/images/product-20.webp?v=2",
+        "width": 1122
+      }
+    ],
+    "width": 1122
+  },
+  "/images/product-21.webp": {
+    "galleryPosition": "50% 58%",
+    "height": 1402,
+    "variants": [
+      {
+        "url": "/images/quality/product-21-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/product-21-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/product-21-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/quality/product-21-900.webp",
+        "width": 900
+      },
+      {
+        "url": "/images/product-21.webp?v=2",
+        "width": 1122
+      }
+    ],
+    "width": 1122
+  },
+  "/images/product-22.webp": {
+    "galleryPosition": "50% 14%",
+    "height": 1402,
+    "variants": [
+      {
+        "url": "/images/quality/product-22-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/product-22-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/product-22-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/quality/product-22-900.webp",
+        "width": 900
+      },
+      {
+        "url": "/images/product-22.webp?v=2",
+        "width": 1122
+      }
+    ],
+    "width": 1122
+  },
+  "/images/product-23.webp": {
+    "galleryPosition": "50% 14%",
+    "height": 1402,
+    "variants": [
+      {
+        "url": "/images/quality/product-23-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/product-23-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/product-23-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/quality/product-23-900.webp",
+        "width": 900
+      },
+      {
+        "url": "/images/product-23.webp?v=2",
+        "width": 1122
+      }
+    ],
+    "width": 1122
+  },
+  "/images/product-24.webp": {
+    "galleryPosition": "50% 48%",
+    "height": 1402,
+    "variants": [
+      {
+        "url": "/images/quality/product-24-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/product-24-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/product-24-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/quality/product-24-900.webp",
+        "width": 900
+      },
+      {
+        "url": "/images/product-24.webp?v=2",
+        "width": 1122
+      }
+    ],
+    "width": 1122
+  },
+  "/images/product-3.webp": {
+    "galleryPosition": "50% 61%",
+    "height": 1402,
+    "variants": [
+      {
+        "url": "/images/quality/product-3-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/product-3-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/product-3-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/quality/product-3-900.webp",
+        "width": 900
+      },
+      {
+        "url": "/images/product-3.webp?v=2",
+        "width": 1122
+      }
+    ],
+    "width": 1122
+  },
+  "/images/product-4.webp": {
+    "galleryPosition": "50% 14%",
+    "height": 1402,
+    "variants": [
+      {
+        "url": "/images/quality/product-4-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/product-4-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/product-4-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/quality/product-4-900.webp",
+        "width": 900
+      },
+      {
+        "url": "/images/product-4.webp?v=2",
+        "width": 1122
+      }
+    ],
+    "width": 1122
+  },
+  "/images/product-5.webp": {
+    "galleryPosition": "50% 14%",
+    "height": 1402,
+    "variants": [
+      {
+        "url": "/images/quality/product-5-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/product-5-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/product-5-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/quality/product-5-900.webp",
+        "width": 900
+      },
+      {
+        "url": "/images/product-5.webp?v=2",
+        "width": 1122
+      }
+    ],
+    "width": 1122
+  },
+  "/images/product-6.webp": {
+    "galleryPosition": "50% 48%",
+    "height": 1402,
+    "variants": [
+      {
+        "url": "/images/quality/product-6-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/product-6-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/product-6-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/quality/product-6-900.webp",
+        "width": 900
+      },
+      {
+        "url": "/images/product-6.webp?v=2",
+        "width": 1122
+      }
+    ],
+    "width": 1122
+  },
+  "/images/product-7.webp": {
+    "galleryPosition": "50% 14%",
+    "height": 1402,
+    "variants": [
+      {
+        "url": "/images/quality/product-7-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/product-7-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/product-7-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/quality/product-7-900.webp",
+        "width": 900
+      },
+      {
+        "url": "/images/product-7.webp?v=2",
+        "width": 1122
+      }
+    ],
+    "width": 1122
+  },
+  "/images/product-8.webp": {
+    "galleryPosition": "50% 58%",
+    "height": 1402,
+    "variants": [
+      {
+        "url": "/images/quality/product-8-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/product-8-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/product-8-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/quality/product-8-900.webp",
+        "width": 900
+      },
+      {
+        "url": "/images/product-8.webp?v=2",
+        "width": 1122
+      }
+    ],
+    "width": 1122
+  },
+  "/images/product-9.webp": {
+    "galleryPosition": "50% 14%",
+    "height": 1402,
+    "variants": [
+      {
+        "url": "/images/quality/product-9-160.webp",
+        "width": 160
+      },
+      {
+        "url": "/images/quality/product-9-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/product-9-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/quality/product-9-900.webp",
+        "width": 900
+      },
+      {
+        "url": "/images/product-9.webp?v=2",
+        "width": 1122
+      }
+    ],
+    "width": 1122
+  },
+  "/images/unisex.webp": {
+    "height": 1536,
+    "variants": [
+      {
+        "url": "/images/quality/unisex-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/unisex-600.webp",
+        "width": 600
+      },
+      {
+        "url": "/images/quality/unisex-840.webp",
+        "width": 840
+      },
+      {
+        "url": "/images/unisex.webp?v=2",
+        "width": 1024
+      }
+    ],
+    "width": 1024
+  },
+  "/images/women.webp": {
+    "height": 1536,
+    "variants": [
+      {
+        "url": "/images/quality/women-360.webp",
+        "width": 360
+      },
+      {
+        "url": "/images/quality/women-600.webp",
+        "width": 600
+      },
+      {
+        "url": "/images/quality/women-840.webp",
+        "width": 840
+      },
+      {
+        "url": "/images/women.webp?v=2",
+        "width": 1024
+      }
+    ],
+    "width": 1024
+  }
+}

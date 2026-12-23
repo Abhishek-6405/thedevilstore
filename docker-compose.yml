@@ -1,0 +1,60 @@
+services:
+  mysql:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: devil_store
+      MYSQL_USER: devil_store
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?Set MYSQL_PASSWORD}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?Set MYSQL_ROOT_PASSWORD}
+      TZ: UTC
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+    volumes:
+      - mysql_data:/var/lib/mysql
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: mysql+pymysql://devil_store:${MYSQL_PASSWORD}@mysql:3306/devil_store?charset=utf8mb4
+      TRUST_PROXY_CLIENT_IP: "true"
+      APP_ENV: "${APP_ENV:-development}"
+      JWT_SECRET: "${JWT_SECRET:?Set JWT_SECRET}"
+      SITE_URL: "${SITE_URL:-http://127.0.0.1:5173}"
+      CORS_ORIGINS: "${CORS_ORIGINS:-http://127.0.0.1:5173,http://localhost:5173}"
+      RAZORPAY_MODE: "${RAZORPAY_MODE:-disabled}"
+      RAZORPAY_KEY_ID: "${RAZORPAY_KEY_ID:-}"
+      RAZORPAY_KEY_SECRET: "${RAZORPAY_KEY_SECRET:-}"
+      RAZORPAY_WEBHOOK_SECRET: "${RAZORPAY_WEBHOOK_SECRET:-}"
+      SMTP_HOST: "${SMTP_HOST:-}"
+      SMTP_PORT: "${SMTP_PORT:-587}"
+      SMTP_TLS_MODE: "${SMTP_TLS_MODE:-starttls}"
+      SMTP_USERNAME: "${SMTP_USERNAME:-}"
+      SMTP_PASSWORD: "${SMTP_PASSWORD:-}"
+      SMTP_FROM: "${SMTP_FROM:-}"
+      CLOUDINARY_URL: "${CLOUDINARY_URL:-}"
+      DEV_ADMIN_EMAIL: "${DEV_ADMIN_EMAIL:-admin@devilstore.test}"
+      DEV_ADMIN_PASSWORD: "${DEV_ADMIN_PASSWORD:-}"
+      DEV_CUSTOMER_EMAIL: "${DEV_CUSTOMER_EMAIL:-customer@devilstore.test}"
+      DEV_CUSTOMER_PASSWORD: "${DEV_CUSTOMER_PASSWORD:-}"
+    depends_on:
+      mysql:
+        condition: service_healthy
+    volumes:
+      - uploads:/srv/backend/uploads
+  web:
+    build:
+      context: frontend
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${FRONTEND_PORT:-5173}:8080"
+    depends_on:
+      - api
+volumes:
+  mysql_data:
+  uploads:
