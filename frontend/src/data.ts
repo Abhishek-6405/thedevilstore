@@ -14,6 +14,11 @@ export type Totals={subtotal:number|string;discount:number|string;shipping:numbe
 export type Order=Totals & {reference:string;email:string;address:Address;status:string;delivery:string;created_at:string;items:{name:string;sku:string;size:string;color:string;price:number;quantity:number}[];payment:{method:string;status:string}}
 export type BagItem={variant_id:number;quantity:number;product:Product}
 type Auth={access_token:string;user:User}
+const apiOrigin=import.meta.env.VITE_API_ORIGIN as string
+const credentials=apiOrigin?'include':'same-origin'
+export const usesExternalApi=()=>Boolean(apiOrigin&&apiOrigin!==window.location.origin)
+export const mediaUrl=(path:string)=>path.startsWith('/uploads/')?apiOrigin+path:path
+
 let token=''
 let refreshPromise:Promise<Auth|null>|undefined
 export const useUser=create<{user:User|null;ready:boolean}>(()=>({user:null,ready:false}))
@@ -23,7 +28,7 @@ export function setAuth(auth:Auth|null){
   useUser.setState({user:auth?.user??null,ready:true})
 }
 export function refresh(){
-  if (!refreshPromise) refreshPromise=fetch('/api/auth/refresh',{method:'POST',credentials:'same-origin'})
+  if (!refreshPromise) refreshPromise=fetch(apiOrigin+'/api/auth/refresh',{method:'POST',credentials})
     .then(async r=>r.ok?await r.json() as Auth:null).catch(()=>null)
     .then(auth=>{setAuth(auth);return auth}).finally(()=>{refreshPromise=undefined})
   return refreshPromise
@@ -33,11 +38,12 @@ export async function api<T>(path:string,method='GET',body?:unknown,retry=true):
   const suppliedToken=token
   if(suppliedToken) headers.Authorization='Bearer '+suppliedToken
   if(body!==undefined && !(body instanceof FormData)) headers['Content-Type']='application/json'
-  const response=await fetch('/api'+path,{method,headers,credentials:'same-origin',body:body instanceof FormData?body:body===undefined?undefined:JSON.stringify(body)})
+  const response=await fetch(apiOrigin+'/api'+path,{method,headers,credentials,body:body instanceof FormData?body:body===undefined?undefined:JSON.stringify(body)})
   if(response.status===401&&retry&&suppliedToken&&token&&!path.startsWith('/auth/')){
     if(token!==suppliedToken||await refresh())return api<T>(path,method,body,false)
   }
   if(response.status===204)return undefined as T
+  if(!response.headers.get('content-type')?.includes('json'))throw new Error('The store API is unavailable. Please try again later.')
   const result=await response.json()
   if(!response.ok){
     const detail=result.detail

@@ -2,6 +2,7 @@
 .env.*
 !.env.example
 .run/
+.vercel/
 node_modules/
 dist/
 .venv/

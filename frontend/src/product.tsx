@@ -3,7 +3,7 @@ import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { useQuery } from '@tanstack/react-query'
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
 import { ArrowLeft, ArrowUpRight, Truck, ZoomIn } from 'lucide-react'
-import { api, errorText, price, type Product, useUser } from './data'
+import { api, errorText, mediaUrl, price, type Product, useUser } from './data'
 import { Empty, Grid, Loading, Meta, Overlay, Photo, photoSizes, Reveal, SectionTitle, StatusMessage } from './ui'
 import { ProductChoices } from './product-choices'
 import { duration, easeOut, fadeIn } from './motion-system'
@@ -33,7 +33,7 @@ function Detail({product:p}:{product:Product}){
   const reduced=useReducedMotion()
   const [params]=useSearchParams()
   const img=p.images[index]
-  const structured={'@type':'Product',name:p.name,description:p.description,sku:p.sku,image:p.images.map(i=>new URL(i.url,window.location.origin).href),brand:{'@type':'Brand',name:'The Devil Store'},offers:{'@type':'Offer',price:price(p),priceCurrency:'INR',availability:'https://schema.org/'+(p.variants.some(v=>v.stock>0)?'InStock':'OutOfStock'),url:window.location.href},...(p.review_count?{aggregateRating:{'@type':'AggregateRating',ratingValue:p.rating,reviewCount:p.review_count}}:{})}
+  const structured={'@type':'Product',name:p.name,description:p.description,sku:p.sku,image:p.images.map(i=>new URL(mediaUrl(i.url),window.location.origin).href),brand:{'@type':'Brand',name:'The Devil Store'},offers:{'@type':'Offer',price:price(p),priceCurrency:'INR',availability:'https://schema.org/'+(p.variants.some(v=>v.stock>0)?'InStock':'OutOfStock'),url:window.location.href},...(p.review_count?{aggregateRating:{'@type':'AggregateRating',ratingValue:p.rating,reviewCount:p.review_count}}:{})}
   return <div className="shell detail-page">
     <Meta title={p.seo_title||p.name} description={p.seo_description||p.description} image={p.images[0]?.url} structured={structured}/>
     <Link className="text-link back-link" to="/shop"><ArrowLeft size={15}/> BACK TO SHOP</Link>

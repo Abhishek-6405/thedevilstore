@@ -10,7 +10,7 @@ import '@fontsource/dm-sans/500.css'
 import '@fontsource/dm-sans/600.css'
 import '@fontsource/dm-sans/700.css'
 import './style.css'
-import { hydrateShop, refresh, setAuth } from './data'
+import { hydrateShop, refresh, setAuth, usesExternalApi } from './data'
 import Layout from './layout'
 import Home from './home'
 import { Empty, Loading, Meta } from './ui'
@@ -47,7 +47,7 @@ class Boundary extends Component<{children:ReactNode},{failed:boolean}>{
 function App(){
   useRecentSync()
   useEffect(()=>{
-    if(!document.cookie.split('; ').some(cookie=>cookie==='devil_session=1')){setAuth(null);return}
+    if(!usesExternalApi()&&!document.cookie.split('; ').some(cookie=>cookie==='devil_session=1')){setAuth(null);return}
     void refresh().then(auth=>{if(auth)void hydrateShop().catch(()=>undefined)})
   },[])
   return <Suspense fallback={<div className="shell section"><Loading/></div>}><Routes>

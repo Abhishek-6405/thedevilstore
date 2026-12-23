@@ -208,6 +208,30 @@ On a fresh checkout, copy `.env.example` to `.env` and set the MySQL and JWT val
 
 For a public deployment, configure your hostname and HTTPS ingress, set `APP_ENV=production`, point `SITE_URL` and `CORS_ORIGINS` to your actual HTTPS origin, and provision an administrator with `docker compose exec api python -m app.provision_admin`. Set up SMTP before enabling password reset, add production merchant and support details, replace demo catalogue imagery and sample reviews, and configure live payment and fulfilment services. Establish database backups, structured monitoring and distributed rate limiting if deploying multiple API workers. The included limiter is process-local. Validate the merchant’s order invoice, policies and tax configuration against their business requirements before accepting real orders. Delivery dates currently use PIN-based estimates. Shipment status is managed by staff in the dashboard.
 
+### Vercel frontend
+
+In the Vercel dashboard select **Add New → Project**, connect GitHub and import `Abhishek-6405/thedevilstore`. Use these settings before clicking **Deploy** yourself.
+
+| Setting | Value |
+| --- | --- |
+| Production branch | `main` |
+| Root directory | `frontend` |
+| Framework preset | Vite |
+| Node.js version | 24.x |
+| Install command | `npm ci` |
+| Build command | `npm run build` |
+| Output directory | `dist` |
+
+[`frontend/vercel.json`](frontend/vercel.json) records the build settings and sends browser routes such as `/lookbook/after-dark-uniform` to the SPA entry point. Requests for API endpoints, uploads and static assets stay outside the SPA fallback. Git pushes do not trigger automatic Vercel deployments. Use the dashboard to create a deployment when ready.
+
+The only frontend environment variable is `VITE_API_ORIGIN`. Once FastAPI is reachable over HTTPS, set it to the API origin with no `/api` suffix under **Settings → Environment Variables → Production**, then deploy again. Set a separate Preview value only if there is an appropriate backend and exact origin allowlist for that preview. Vite embeds this value in the public JavaScript, so use it only for the URL.
+
+Leave `VITE_API_ORIGIN` unset while the backend is unavailable. The frontend can build and serve its static assets and routes, while API-backed features require FastAPI. This configuration adds no Vercel API rewrites. The FastAPI sitemap and robots endpoints are also unavailable at the Vercel frontend origin until hosting for them is configured.
+
+For a direct browser connection to FastAPI, add the exact frontend HTTPS origin to backend `CORS_ORIGINS` and set backend `SITE_URL` to the public storefront origin. For sign-in to persist across reloads, use same-site HTTPS domains for the storefront and API, or configure same-origin proxying once the real backend URL is available. The backend's current `SameSite=Strict` refresh cookies cannot maintain a session between unrelated sites. Configure all database and service credentials on the backend host.
+
+Local development still uses the Vite proxy when `VITE_API_ORIGIN` is unset. To test a hosted API locally, copy [`frontend/.env.example`](frontend/.env.example) to the ignored `frontend/.env.local` only if that file does not already exist, or set `VITE_API_ORIGIN` in the shell. Keep the existing `STORE_DEV_API_ORIGIN` setting for local FastAPI.
+
 ### Production configuration and launch gates
 
 | Scope | Variables |

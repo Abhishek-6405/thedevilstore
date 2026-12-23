@@ -1,5 +1,6 @@
 .env*
 .run
+**/.vercel
 **/node_modules
 **/.venv
 **/__pycache__

@@ -2,7 +2,7 @@ import { useEffect, useId, useRef, type ReactNode, type Ref } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion, useIsPresent, useReducedMotion } from 'motion/react'
 import { ArrowUpRight, Heart, X } from 'lucide-react'
-import { inr, price, type Product, useShop } from './data'
+import { inr, mediaUrl, price, type Product, useShop } from './data'
 import { beat, duration, easeOut, fadeIn, revealViewport, riseIn, tap } from './motion-system'
 import imageVariants from './image-variants.json'
 
@@ -26,7 +26,7 @@ const sources:Partial<Record<string,PhotoSource>>=imageVariants
 export function Photo({src,mobileSrc,alt='',eager=false,priority=false,sizes=photoSizes.full,className='',gallery=false}:{
   src?:string;mobileSrc?:string;alt?:string;eager?:boolean;priority?:boolean;sizes?:string;className?:string;gallery?:boolean
 }){
-  const source=src||'/images/fallback.webp'
+  const source=mediaUrl(src||'/images/fallback.webp')
   const local=sources[source]
   const mobile=mobileSrc?sources[mobileSrc]:undefined
   const candidates=(entry:PhotoSource)=>entry.variants.map(({width,url})=>url+' '+width+'w').join(', ')
@@ -138,7 +138,7 @@ export function Meta({title,description,image,structured,noIndex=false}:{title:s
     document.title=title.includes('The Devil Store')?title:title+' | The Devil Store'
     const desc=description??'Independent streetwear. Explore new collections, heavyweight essentials and statement layers from The Devil Store.'
     const url=window.location.origin+pathname
-    const absoluteImage=new URL(image??'/images/hero.webp',window.location.origin).href
+    const absoluteImage=new URL(mediaUrl(image??'/images/hero.webp'),window.location.origin).href
     const privatePage=/^\/(?:admin|account|cart|checkout|order-confirmation|login|register|forgot-password|reset-password|wishlist|recently-viewed|search)(?:\/|$)/.test(pathname)
     for(const [name,content] of Object.entries({description:desc,robots:privatePage||noIndex?'noindex, follow':'index, follow','og:title':document.title,'og:description':desc,'og:image':absoluteImage,'og:url':url,'og:type':pathname.startsWith('/product/')&&structured?'product':'website','twitter:card':'summary_large_image','twitter:title':document.title,'twitter:description':desc,'twitter:image':absoluteImage})){
       const attr=name.startsWith('og:')?'property':'name'
