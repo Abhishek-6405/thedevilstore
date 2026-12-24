@@ -154,7 +154,8 @@ def invalid_request(request,exc):
 for router in (auth.router,catalog.router,account.router,orders.router,admin.router,
                lookbooks.router, lookbooks.management, stock_notifications.router, stock_notifications.management):
     app.include_router(router,prefix="/api")
-app.mount("/uploads",StaticFiles(directory=admin.uploads),name="uploads")
+if not settings.vercel:
+    app.mount("/uploads",StaticFiles(directory=admin.uploads),name="uploads")
 
 
 @app.get("/api/health")

@@ -208,7 +208,26 @@ On a fresh checkout, copy `.env.example` to `.env` and set the MySQL and JWT val
 
 For a public deployment, configure your hostname and HTTPS ingress, set `APP_ENV=production`, point `SITE_URL` and `CORS_ORIGINS` to your actual HTTPS origin, and provision an administrator with `docker compose exec api python -m app.provision_admin`. Set up SMTP before enabling password reset, add production merchant and support details, replace demo catalogue imagery and sample reviews, and configure live payment and fulfilment services. Establish database backups, structured monitoring and distributed rate limiting if deploying multiple API workers. The included limiter is process-local. Validate the merchant’s order invoice, policies and tax configuration against their business requirements before accepting real orders. Delivery dates currently use PIN-based estimates. Shipment status is managed by staff in the dashboard.
 
-### Vercel frontend
+### Vercel Services
+
+For the single-project layout, import the GitHub repository with the **Services** preset and use the repository root. The root [`vercel.json`](vercel.json) declares `frontend` (Vite, `npm ci`, `npm run build`, `dist`) and `backend` (FastAPI, `app.main:app`, Python 3.12). Choose Node.js 24.x for the frontend. Git-triggered deployments are disabled.
+
+Public requests under `/api` go to FastAPI with the original path and query string. FastAPI also serves `/robots.txt` and `/sitemap.xml`. Vite serves all other paths, with a SPA fallback for nested browser routes. The browser uses relative `/api` requests on the same origin. Leave `VITE_API_ORIGIN` unset. The services require no private binding. [Vercel Services routing](https://vercel.com/docs/services/routing)
+
+| Scope | Vercel settings |
+| --- | --- |
+| Required | `APP_ENV=production`, `DATABASE_URL` for the external managed MySQL database, `JWT_SECRET` with at least 32 characters, `SITE_URL` as the canonical HTTPS origin, and `CORS_ORIGINS` with the same origin plus any additional exact permitted HTTPS origins. Set `RAZORPAY_MODE=disabled` for a COD-only demo. |
+| Persistent uploads | Set `CLOUDINARY_URL` with a Cloudinary connection string and enable **Access to System Environment Variables** so the runtime exposes `VERCEL=1`. The backend requires Cloudinary in this mode and skips local upload-directory creation and mounting. Use Vercel secrets for the connection string. |
+| Optional payment and email | `RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET`, and `RAZORPAY_WEBHOOK_SECRET` are required if enabling online payments with `RAZORPAY_MODE=test` or `live`. For SMTP use `SMTP_HOST`, `SMTP_FROM`, `SMTP_PORT`, `SMTP_TLS_MODE`, and, where required, `SMTP_USERNAME` and `SMTP_PASSWORD`. |
+| Leave unset | `VITE_API_ORIGIN`, `DEV_ADMIN_PASSWORD`, and `DEV_CUSTOMER_PASSWORD`. Docker and local Vite variables such as `MYSQL_ROOT_PASSWORD`, `MYSQL_PASSWORD`, `API_PORT`, `FRONTEND_PORT`, and `STORE_DEV_API_ORIGIN` are for the local setup. Keep `TRUST_PROXY_CLIENT_IP=false` unless a trusted ingress specifically sets and overwrites the header expected by the API. |
+
+Run `alembic upgrade head` against the managed database from a trusted terminal or release job before deploying. Run `python -m app.seed` to provision roles on a fresh production database, then `python -m app.provision_admin` to create an administrator. Both commands run from `backend`. The production seed only adds roles. Add merchandise through the admin interface or import a reviewed catalogue separately. Keep Preview on a separate database and explicitly allow only the preview origins you use. Confirm TLS, reachability, and connection limits with the database provider.
+
+Bundled images under `/images/` ship with the frontend. Move any existing `/uploads/` files to Cloudinary and update their catalogue or content references before cutover. Vercel's default 4.5 MB request-body limit is below the application's 8 MB image limit, including multipart overhead. On an eligible plan, the large-body opt-in can preserve the current application limit. [Vercel Functions limits](https://vercel.com/docs/functions/limitations)
+
+The current stock-email queue and Razorpay reservation reconciliation are in-process polling loops. Request-scoped Functions are unsuitable as the sole continuous worker. A persistent external worker or a scheduled queue consumer is required for reliable processing. Keep online payments disabled until reconciliation is in place. With SMTP unset, the admin queue continues to support manual handling. Verify SMTP transport and request-scoped password reset delivery separately before offering it. [Vercel background workloads](https://vercel.com/kb/guide/background-workers-on-vercel)
+
+### Standalone Vercel frontend
 
 In the Vercel dashboard select **Add New → Project**, connect GitHub and import `Abhishek-6405/thedevilstore`. Use these settings before clicking **Deploy** yourself.
 

@@ -21,7 +21,8 @@ from .stock_notifications import queue_restock
 
 router=APIRouter(prefix="/admin",dependencies=[Depends(admin)],tags=["administration"])
 uploads=ROOT/"backend"/"uploads"
-uploads.mkdir(exist_ok=True)
+if not settings.vercel:
+    uploads.mkdir(exist_ok=True)
 
 
 def log(db,user,action,resource,target):

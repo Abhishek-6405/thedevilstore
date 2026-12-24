@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parents[2]
 
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=ROOT / ".env", extra="ignore", hide_input_in_errors=True)
+    vercel: bool = False
     app_env: Literal["development", "test", "production"] = "development"
     database_url: str = Field("mysql+pymysql://devil_store@127.0.0.1/devil_store",repr=False)
     jwt_secret: str = Field("",repr=False)
@@ -48,6 +49,8 @@ class Settings(BaseSettings):
 
     @model_validator(mode="after")
     def validate_deployment(self):
+        if self.vercel and not self.cloudinary_url:
+            raise ValueError("Vercel deployments require CLOUDINARY_URL for persistent uploads.")
         if self.razorpay_key_id.startswith("rzp_live_") and self.online_payments and (
             not self.production or self.razorpay_mode != "live"
         ):
