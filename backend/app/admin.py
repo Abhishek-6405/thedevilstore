@@ -498,6 +498,10 @@ def edit_page(page:str,payload:PageData,db=Depends(db_session),user=Depends(admi
 
 @router.post("/upload")
 def upload(file:UploadFile=File(...),db=Depends(db_session),user=Depends(admin)):
+    if settings.vercel and not settings.cloudinary_url:
+        raise HTTPException(
+            503, "Image uploads are unavailable until Cloudinary is configured. You can still use an existing store image URL."
+        )
     raw=file.file.read(8*1024*1024+1)
     if len(raw)>8*1024*1024:
         raise HTTPException(413,"Images must be under 8 MB.")

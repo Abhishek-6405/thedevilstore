@@ -49,8 +49,6 @@ class Settings(BaseSettings):
 
     @model_validator(mode="after")
     def validate_deployment(self):
-        if self.vercel and not self.cloudinary_url:
-            raise ValueError("Vercel deployments require CLOUDINARY_URL for persistent uploads.")
         if self.razorpay_key_id.startswith("rzp_live_") and self.online_payments and (
             not self.production or self.razorpay_mode != "live"
         ):
